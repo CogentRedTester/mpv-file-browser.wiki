@@ -37,6 +37,12 @@ Implements a virtual directory of favourited files and folders.
 
 ## Wrappers
 
+[**filter-paths**](https://github.com/CogentRedTester/mpv-file-browser/issues/52#issuecomment-1124838997)  
+Hides directories or files that match the specified absolute paths.
+
+[**filter-recyclebin**](https://github.com/CogentRedTester/mpv-file-browser/issues/52#issuecomment-1120615541)  
+Hides the `$RECYCLE.BIN` directories on windows drives.
+
 [**home-label**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/home-label.lua)  
 Replaces the user's home directory in the directory header with `~/`.
 
@@ -55,6 +61,9 @@ the add-on shows the DVD titles.
 [**find**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/find.lua)  
 Allows one to search the contents of the directory with `Ctrl+f`. Use `Ctrl+F` for Lua pattern support. Use `n` to cycle through results.
 Requires [mpv-user-input](https://github.com/CogentRedTester/mpv-user-input).
+
+[**refresh-directory**](https://github.com/CogentRedTester/mpv-file-browser/issues/61#issuecomment-1148133504)  
+Creates a script-message that refreshes the specified directory.
 
 [**winroot**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/winroot.lua)  
 Automatically populates the root with windows drives.
