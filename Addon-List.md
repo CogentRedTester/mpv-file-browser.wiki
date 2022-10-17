@@ -65,5 +65,11 @@ Requires [mpv-user-input](https://github.com/CogentRedTester/mpv-user-input).
 [**refresh-directory**](https://github.com/CogentRedTester/mpv-file-browser/issues/61#issuecomment-1148133504)  
 Creates a script-message that refreshes the specified directory.
 
+[**root**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/root.lua)  
+An addon that loads root items from a `~~/script-opts/file-browser-root.json` file.
+The contents of this file will override the root script-opt.
+The main purpose of this addon is to allow for users to customise the appearance of their root items
+using the label or ass fields
+
 [**winroot**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/winroot.lua)  
 Automatically populates the root with windows drives.
