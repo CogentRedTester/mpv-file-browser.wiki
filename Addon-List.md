@@ -46,6 +46,9 @@ Hides the `$RECYCLE.BIN` directories on windows drives.
 [**home-label**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/home-label.lua)  
 Replaces the user's home directory in the directory header with `~/`.
 
+[**sort-date**](https://github.com/CogentRedTester/mpv-file-browser/issues/82#issuecomment-1342220863)  
+Toggles between sorting by last modified and sorting alphabetically when the `^` key is pressed.
+
 [**url-decode**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/url-decode.lua)  
 Decodes URL directories to make them more readable. Does not decode the names of items in the list.
 
