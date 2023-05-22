@@ -76,3 +76,15 @@ using the label or ass fields
 
 [**winroot**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/winroot.lua)  
 Automatically populates the root with windows drives.
+
+## Non Addon Companion Scripts
+
+These are not addons, they are normal scripts that are placed in the `~~/scripts` directory.
+However, these scripts may require that file-browser also be installed.
+
+[**sub-loader**](https://github.com/CogentRedTester/mpv-file-browser/issues/92#issuecomment-1557065729)  
+Loads external subtitles using file-browser's directory parsing. Replicates the behaviour of
+mpv's [`sub-auto`](https://mpv.io/manual/master/#options-sub-auto) and
+[`sub-file-paths`](https://mpv.io/manual/master/#options-sub-file-paths) options.
+Can be used to add external subtitle support for FTP and Apache file servers using the
+relevant addons.
