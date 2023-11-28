@@ -74,6 +74,10 @@ The contents of this file will override the root script-opt.
 The main purpose of this addon is to allow for users to customise the appearance of their root items
 using the label or ass fields
 
+[windows-sort](https://github.com/CogentRedTester/mpv-file-browser/issues/99#issuecomment-1829221378)  
+Change the file-browser sorting algorithm to match the sorting done by File Explorer on Windows.
+Requires a build of mpv that uses LuaJit.
+
 [**winroot**](https://github.com/CogentRedTester/mpv-file-browser/blob/master/addons/winroot.lua)  
 Automatically populates the root with windows drives.
 
